@@ -2,15 +2,15 @@
   "commitish" : "4.3.3",
   "iOS" : [
     {
-      "swiftToolchainVersion" : "5.8.1 (swiftlang-5.8.0.124.5 clang-1403.0.22.11.100)",
-      "hash" : "70a1b03e06e8f95c7ae3376e6e972e8a3b05474acb6d5030a5f1d28a3ed61564",
+      "swiftToolchainVersion" : "5.9 (swiftlang-5.9.0.128.108 clang-1500.0.40.1)",
+      "hash" : "be71f8eae3d0c343fc5175afad53b5657a83554c3448193745888d213e589e26",
       "name" : "InputBarAccessoryView",
       "container" : "InputBarAccessoryView.xcframework",
       "identifier" : "ios-arm64"
     },
     {
-      "swiftToolchainVersion" : "5.8.1 (swiftlang-5.8.0.124.5 clang-1403.0.22.11.100)",
-      "hash" : "9d2470118873f42dc3d4dd4185a3561b3356ec5e7583334dfac3528da48f1fb9",
+      "swiftToolchainVersion" : "5.9 (swiftlang-5.9.0.128.108 clang-1500.0.40.1)",
+      "hash" : "b16a431b04c99afd4c6bb16f3b5e62361eae7136c80a3a93b3f42ae806e7ed6f",
       "name" : "InputBarAccessoryView",
       "container" : "InputBarAccessoryView.xcframework",
       "identifier" : "ios-arm64_x86_64-simulator"
