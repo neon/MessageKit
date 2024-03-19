@@ -1,34 +1,20 @@
-// swift-tools-version:5.0
+// swift-tools-version:5.5
+// The swift-tools-version declares the minimum version of Swift required to build this package.
+
 import PackageDescription
 
 let package = Package(
-   name: "InputBarAccessoryView",
-   platforms: [.iOS(.v9)],
-   products: [
-       .library(
+    name: "InputBarAccessoryView",
+    platforms: [.iOS(.v13)],
+    products: [
+        .library(name: "InputBarAccessoryView", targets: ["InputBarAccessoryView"]),
+    ],
+    targets: [
+        .target(
             name: "InputBarAccessoryView",
-            targets: ["InputBarAccessoryView"]),
-       .library(
-            name: "RxExtensions",
-            targets: ["RxExtensions"])
-   ],
-   dependencies: [
-        .package(url: "https://github.com/ReactiveX/RxSwift.git", from: "5.1.1")
-   ],
-   targets: [
-       .target(
-           name: "InputBarAccessoryView",
-           path: "Sources"
-       ),
-       .target(
-           name: "RxExtensions",
-           dependencies: [
-               "InputBarAccessoryView",
-               "RxSwift",
-               "RxCocoa"
-           ],
-           path: "RxInputBarAccessoryView"
-       )
-   ],
-   swiftLanguageVersions: [.v5]
+            path: "Sources",
+            exclude: ["Supporting/Info.plist"]
+        )
+    ],
+    swiftLanguageVersions: [.v5]
 )
