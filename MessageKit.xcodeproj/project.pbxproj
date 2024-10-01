@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 60;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -101,7 +101,6 @@
 		B7A03F731F866A06006AEF79 /* MessageKit+Availability.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A03F701F866A06006AEF79 /* MessageKit+Availability.swift */; };
 		B7A03F751F866A06006AEF79 /* MessageKit.h in Headers */ = {isa = PBXBuildFile; fileRef = B7A03F721F866A06006AEF79 /* MessageKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		B7A03F7B1F866B85006AEF79 /* MessageCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A03F7A1F866B85006AEF79 /* MessageCollectionViewCell.swift */; };
-		F49AA3932CAAFDDE005B55C5 /* InputBarAccessoryView in Frameworks */ = {isa = PBXBuildFile; productRef = F49AA3922CAAFDDE005B55C5 /* InputBarAccessoryView */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -234,7 +233,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				6B96052A2911CCAD006552B4 /* InputBarAccessoryView.xcframework in Frameworks */,
-				F49AA3932CAAFDDE005B55C5 /* InputBarAccessoryView in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -596,7 +594,6 @@
 			);
 			mainGroup = 88916B181CF0DF2F00469F91;
 			packageReferences = (
-				F49AA3912CAAFDDE005B55C5 /* XCLocalSwiftPackageReference "Carthage/Checkouts/InputBarAccessoryView" */,
 			);
 			productRefGroup = 88916B231CF0DF2F00469F91 /* Products */;
 			projectDirPath = "";
@@ -808,7 +805,7 @@
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
@@ -861,7 +858,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -1005,20 +1002,6 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCLocalSwiftPackageReference section */
-		F49AA3912CAAFDDE005B55C5 /* XCLocalSwiftPackageReference "Carthage/Checkouts/InputBarAccessoryView" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = Carthage/Checkouts/InputBarAccessoryView;
-		};
-/* End XCLocalSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		F49AA3922CAAFDDE005B55C5 /* InputBarAccessoryView */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = InputBarAccessoryView;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 88916B191CF0DF2F00469F91 /* Project object */;
 }
