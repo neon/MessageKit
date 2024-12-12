@@ -34,7 +34,7 @@ public extension MessagesLayoutDelegate {
     ///   - messagesCollectionView: The `MessagesCollectionView` in which this cell will be displayed.
     /// - Returns: Optional CGSize for the avatar image view. If nil is returned or delegate method is not implemented,
     /// size from `MessageSizeCalculator`'s `incomingAvatarSize` or `outgoingAvatarSize` will be used depending if the message is outgoing or incoming
-    func avatarSize(for message: MessageType, at indexPath: IndexPath, in messagesCollectionView: MessagesCollectionView)
+    func avatarSize(for _: MessageType, at _: IndexPath, in _: MessagesCollectionView)
     -> CGSize? {
         fatalError("avatarSize(for:at:in) has been removed in MessageKit 1.0.")
     }
