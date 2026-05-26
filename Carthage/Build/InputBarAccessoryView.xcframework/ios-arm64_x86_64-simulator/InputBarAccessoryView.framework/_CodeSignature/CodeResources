@@ -6,19 +6,19 @@
 	<dict>
 		<key>Headers/InputBarAccessoryView-Swift.h</key>
 		<data>
-		exeAfd2sFjEiblTOHuRP6AANx70=
+		peKfJTiTCWFNUMLSEMuKmQAegdY=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		AZgEbmtIjO7NUFUZQt1IZs1sXFI=
+		FVC3FOfwVYk+3L+BmrZGLQ8rxBo=
 		</data>
 		<key>Modules/InputBarAccessoryView.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		/YC+b10ezNWtzPAbEuM0XEDUGAE=
+		FYre00dv/svy458IyIPLwOGmN/w=
 		</data>
 		<key>Modules/InputBarAccessoryView.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		RLgQgIn5q/RRV4sCAu/BHSkMkP0=
+		3HSlcEhsstJPK66j5Bn/K0pzwnw=
 		</data>
 		<key>Modules/InputBarAccessoryView.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -26,11 +26,11 @@
 		</data>
 		<key>Modules/InputBarAccessoryView.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		DOQdtB79+JHpk4aGmk5BcKNb1IQ=
+		oatOGLmLqeVyMAKgilBGvZeb354=
 		</data>
 		<key>Modules/InputBarAccessoryView.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mqxUroNZw9P84bn07nipndoqoQc=
+		hQVix9Sdh8X85Bg3JAhzKeHwb/c=
 		</data>
 		<key>Modules/InputBarAccessoryView.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -38,15 +38,15 @@
 		</data>
 		<key>Modules/InputBarAccessoryView.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		mHbCu02+SgFGbvBTjoJdhpdVVqo=
+		UFiiZzzUtrDeCfdTqYvdt/fqpes=
 		</data>
 		<key>Modules/InputBarAccessoryView.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		J1Z9beARPZ89xfi2AXGOT25V6N4=
+		hQH/eFnOT60F58IqaeYVej7E7VM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		WAbXq6lzm3esjA4nmSjPYfts9ak=
+		ya0rDWHzBdo5KwVylkE52UQ+VSk=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -55,21 +55,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VAVMaL2oIPbefDtksCmwegYBPSivqG6VOAZ7832VBt8=
+			2gBwETPm7Ne1FZ0wC9oEh201w5f9qOHEEmUEdujXNag=
 			</data>
 		</dict>
 		<key>Modules/InputBarAccessoryView.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PR/YdD67QPqI9/H516uj9oBAk+WYUIMMDOvEzRN8/RE=
+			9BGG8zP//wP3M1KBH7FusPZvL2ssA5QofUhdqzKmVNc=
 			</data>
 		</dict>
 		<key>Modules/InputBarAccessoryView.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jwtnYIuV2yWXZojcKcldFiTRP6D20aUBMHOhk/a4q/c=
+			q7BRPdGBY375TH1A9pIfcddqfttQVW6P4Hnco4QxzSU=
 			</data>
 		</dict>
 		<key>Modules/InputBarAccessoryView.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -83,14 +83,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			TrkeEKDDg1QUmYo4J7CBJ+SaSbX+Ww1XYKBimnxYU3o=
+			HaBus0JrjQXqKNTcVXA+SABMn1M5ZqUrt5+8zxNzpD8=
 			</data>
 		</dict>
 		<key>Modules/InputBarAccessoryView.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3AMBZwR/fFpZeGHO0i24TG1066/41VQQfuK/PczyEUI=
+			LuGgkWrmBTEeKmyboMBwfMD51yNmysEdqv2sJDLlm4I=
 			</data>
 		</dict>
 		<key>Modules/InputBarAccessoryView.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -104,21 +104,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PYwUSMFS/JQmmtnmNuJttDt2r/qSksp7qVxwU/8H9FQ=
+			L1nf15M4rahwOfd5YqiD/regZlTr6v1TyaJCmWQSQmA=
 			</data>
 		</dict>
 		<key>Modules/InputBarAccessoryView.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jGjXaAPE3SEUT85I+YiRaOpyKj6rYtPnYr5LSM5nQiM=
+			8RH/fl4P0Ni+FWAXrHViSIHTf5Mot4PwXSFpgs3KsOE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KX2TbVAISXtGCCF+1flGKd23Vx7V7W73/cA5t2DUwa8=
+			EnMOtoTCgu9WwYWSIRwda91A5H8EDMLuz5ZiDq0M6ho=
 			</data>
 		</dict>
 	</dict>
